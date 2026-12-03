@@ -51,7 +51,7 @@
 
 ## 📝 Hobby & Inspiração
 
-- Adoro aprendizado contínuo via blogs, cursos e leitura de código
+- 📝 Aprendizado contínuo via blogs, cursos e leitura de código
 - 🎧 Música para codar e café forte
 - 💬 Jesus é o caminho, a verdade e a vida!
 
